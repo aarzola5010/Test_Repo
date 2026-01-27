@@ -1,5 +1,2 @@
-<<<<<<< HEAD
+console.log("trivial change");
 
-=======
-console.log("here comes trouble");
->>>>>>> trouble
